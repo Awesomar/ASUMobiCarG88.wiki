@@ -2,3 +2,4 @@
 15. _Omar Hammad_ and _Ammar_made the second part of the body using laser cutting (10 LE), and bought rivets for the body (8 LE)
 16. We gathered again to fix some issues and upload the arduino codes _( Aya Hany- Tasneem Aly- Omar Hammad- Ammar  Yasser- Omar Ahmed Mahmoud- Omar Ahmed- Omar Ibrahim )_
 17. We recorded the video of our Car when ultrasonic and bluetooth both worked.
+18. We are trying to develop the mobile application as right now when we press the forward button for example, the car keeps moving forward even after removing our hand from the forward button, and it stops only by pressing the stop button. So we are trying to remove the stop button and make the car stop automatically when we remove our finger from the forward button.
