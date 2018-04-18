@@ -1,6 +1,6 @@
 # list of items 
 
-| Tables        | Are           | Cool  |
+| Item       | Number          | Price |
 | ------------- |:-------------:| -----:|
 | 1. RW002 Robote wheel     | 2 | 60 LE |
 | 2.Ultrasonic Sensor      | 1      |   48 LE |
