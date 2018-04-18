@@ -25,4 +25,5 @@
 | 21. Wax | 1 | 5 LE |
 | 22. shekarton | 2 | 13 LE |
 | 23. jumpers | Many | 20 LE |
-
+| 24. Laser Cutting | 3 | 35 LE |
+| 25. rivets for the body | 12 | 12 LE |  
