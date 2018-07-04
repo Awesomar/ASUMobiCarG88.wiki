@@ -26,4 +26,6 @@
 | 22. Welding tape | 2 | 13 LE |
 | 23. Jumpers | Many | 20 LE |
 | 24. Laser Cutting | 3 | 35 LE |
-| 25. Rivets for the body | 12 | 12 LE |  
+| 25. Rivets for the body | 12 | 12 LE | 
+| 26. Hall effect sensor | 1 | 10 LE |
+| 27. Magnet | 3 | 24 LE | 
