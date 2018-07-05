@@ -13,3 +13,9 @@
 1- we brought another magnets to increase the accuracy.
 2- the distance was measured correctly and the RC car moved in a proper way.
 3- we tried to calculate how many turns would make the RC car to rotate 360 degrees, but in every time it gave us different number of turns.
+
+# Meeting 3 ( Wednesday 4\7)
+
+## Attendees: Omar ahmad , Ammar Yasser , Omar Hammad, Tasneem Aly , Omar Ibrahem and Aya Hany
+1- We changed the code several times to calculate how many turns would make the RC car to rotate 360 degrees but in every single time we failed doing this, so we thought at the end of the day to change the hall sensor and magnets and use photo interrupter instead.
+ 
